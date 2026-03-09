@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Result Calculation System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+<div class="login-box" id="loginPage">
+
+<h2>🔐 Login</h2>
+
+<input type="text" id="username" placeholder="Enter Username">
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="login()">Login</button>
+
+<p id="loginMsg" style="color:red;"></p>
+
+</div>
+
+<!-- MAIN SYSTEM -->
+<div class="container" id="mainSystem">
+
+<h2>🎓 Student Result System</h2>
+
+<input type="text" id="name" placeholder="Enter Student Name">
+
+<input type="number" id="telugu" placeholder="Telugu Marks">
+<input type="number" id="hindi" placeholder="Hindi Marks">
+<input type="number" id="english" placeholder="English Marks">
+<input type="number" id="maths" placeholder="Maths Marks">
+<input type="number" id="science" placeholder="Science Marks">
+<input type="number" id="social" placeholder="Social Marks">
+
+<button onclick="calculateResult()">Calculate Result</button>
+
+<div class="result-box" id="result"></div>
+
+</div>
+
+<div class="history" id="historySection">
+
+<h3>📜 Result History</h3>
+
+<table id="historyTable">
+
+<tr>
+<th>Name</th>
+<th>Total</th>
+<th>Percentage</th>
+<th>Grade</th>
+<th>Status</th>
+</tr>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
